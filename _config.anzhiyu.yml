@@ -131,11 +131,11 @@ katex:
 # --------------------------------------
 
 # Favicon（网站图标）
-favicon: https://fast.gaojincheng.top/imags/favicon.ico
+favicon: https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/favicon.ico
 
 # Avatar (头像)
 avatar:
-  img: https://fast.gaojincheng.top/imags/avatar.jpg
+  img: https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/avatar.jpg
   effect: false
 
 # Disable all banner image

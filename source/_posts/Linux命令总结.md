@@ -6,7 +6,7 @@ categories:
   - Linux
 tags: 
   - Linux
-cover: https://fast.gaojincheng.top/imags/2.png
+cover: https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/2.png
 ---
 
 # 常用命令
