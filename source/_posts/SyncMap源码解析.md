@@ -8,7 +8,7 @@ tags:
   - 源码解析
 top_img: false
 date: 2024-03-03 13:02:24
-cover: https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/RedLeaf.png
+cover: https://fast.gaojincheng.top/imags/RedLeaf.png
 sticky:
 
 ---

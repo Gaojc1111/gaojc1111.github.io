@@ -2,7 +2,7 @@
 title: "每周翻译系列第一篇-当我需要的时候再去学"
 date: 2025-02-18T17:46:40+08:00
 comments: true
-cover: https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/cat.png
+cover: https://fast.gaojincheng.top/imags/cat.png
 ---
 ## 前言
 为了锻炼英语阅读能力，我决定每周翻译一篇个人认为讲得不错的文章，不限制主题。本文是第一篇，[The Greatest Developer Fallacy Or The Wisest Words You’ll Ever Hear](https://skorks.com/2011/02/the-greatest-developer-fallacy-or-the-wisest-words-youll-ever-hear/)？第一次看到这篇文章是在[耗子叔的博客](https://coolshell.cn)，个人认为说的很有道理，深受启发，遂作为第一篇翻译文章。

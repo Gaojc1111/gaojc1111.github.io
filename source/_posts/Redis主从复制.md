@@ -5,7 +5,7 @@ tags:
   - Redis
 categories: 
   - Redis
-cover: https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/4.png
+cover: https://fast.gaojincheng.top/imags/4.png
 ---
 
 ## 前言
@@ -92,7 +92,7 @@ OK
 
 ## 5. PSYNC 命令的实现
 
-<img src="https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/Redis%E4%B8%BB%E4%BB%8E%E5%A4%8D%E5%88%B601.png" alt="Redis主从复制01" style="zoom: 50%;" />
+<img src="https://fast.gaojincheng.top/imags/Redis%E4%B8%BB%E4%BB%8E%E5%A4%8D%E5%88%B601.png" alt="Redis主从复制01" style="zoom: 50%;" />
 
 ## 6. 心跳检测
 
