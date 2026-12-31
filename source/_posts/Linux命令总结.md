@@ -6,7 +6,7 @@ categories:
   - Linux
 tags: 
   - Linux
-cover: https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/2.png
+cover: https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/2.png?x-oss-process=image/resize,m_lfit,w_1600/format,webp/quality,q_80
 ---
 
 # 常用命令

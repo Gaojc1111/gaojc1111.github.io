@@ -5,6 +5,6 @@ tags:
   - Redis
 categories:
   - Redis
-cover: https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/5.png
+cover: https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/5.png?x-oss-process=image/resize,m_lfit,w_1600/format,webp/quality,q_80
 ---
 

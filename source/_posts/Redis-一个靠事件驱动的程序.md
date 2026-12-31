@@ -3,7 +3,7 @@ title: Redis：一个靠事件驱动的程序
 date: 2025-04-16 20:28:13
 tags:
   - Redis
-cover: https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/3.png
+cover: https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/3.png?x-oss-process=image/resize,m_lfit,w_1600/format,webp/quality,q_80
 ---
 Redis服务器本身其实是一个事件驱动程序，内部的所有操作基本都是靠事件进行驱动，也可以说，每一个操作都是一个事件。
 
@@ -21,7 +21,7 @@ Redis基于Reactor模式，开发了自己的网络事件处理器，也称为�
 
 文件事件处理器由四个部分组成：套接字，I/O多路复用程序，文件事件分配器，事件处理器。
 
-<img src="https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/Redis%E4%BA%8B%E4%BB%B601.png" alt="Redis事件01" style="zoom:50%;" />
+<img src="https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/Redis%E4%BA%8B%E4%BB%B601.png?x-oss-process=image/resize,m_lfit,w_1600/format,webp/quality,q_85" alt="Redis事件01" style="zoom:50%;" />
 
 I/O多路复用程序会监听多个套接字，当套接字准备好执行 连接应答( accept )、写入、读取关闭等操作时，I/O多路复用程序就会将这些套接字放到一个队列里面，每次会从队列中拿取一个发给文件事件分配器，只有当拿取的这个事件执行完毕，才会发送下一个队列里的事件。
 

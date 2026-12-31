@@ -6,7 +6,7 @@ categories:
   - MySQL
 tags:
   - MySQL
-cover: https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/Link.png
+cover: https://hbzhtd.oss-cn-beijing.aliyuncs.com/imags/Link.png?x-oss-process=image/resize,m_lfit,w_1600/format,webp/quality,q_80
 ---
 
 # 基本查询
